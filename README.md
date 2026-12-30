@@ -1,86 +1,54 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Wong Jing Xuan, Network Security student at UTM"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d2ff&height=230&section=header&text=Wong%20Jing%20Xuan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%26%20Network%20Security&descAlignY=60" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=480&lines=Learn+%7C+Code+%7C+Explore;Building+My+Cybersecurity+Journey;Technology+Never+Stops+Evolving" alt="Learn, code, explore"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00D2FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Jing+Xuan+%F0%9F%91%8B;Student+at+UTM+%F0%9F%8E%93;C%2B%2B+coder+%F0%9F%92%BB;Network+Security+%F0%9F%94%90" alt="typing" />
 
-📍 Johor Bahru, Malaysia &nbsp;&nbsp; 🎓 Universiti Teknologi Malaysia
+<br/>
 
-<a href="https://github.com/xuan554871-sys"><img src="https://img.shields.io/badge/GitHub-0D2147?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<img src="https://komarev.com/ghpvc/?username=xuan554871-sys&style=for-the-badge&color=00d2ff&label=PROFILE+VIEWS" alt="views" />
+<img src="https://img.shields.io/github/followers/xuan554871-sys?style=for-the-badge&color=302b63&label=FOLLOWERS" alt="followers" />
 
 </div>
 
-## 👨‍💻 About me
+## 🚀 About Me
 
-Hello! I'm Wong Jing Xuan, studying Network Security at UTM. I enjoy exploring technology, programming, computer systems and cybersecurity.
+- 🎓 Computer Science & Network Security student at **UTM**
+- 💻 I code in **C++**
+- 🔐 Into networks and security
+- 🇲🇾 Based in Malaysia
 
-```yaml
-university : UTM
-field      : Network Security
-location   : Johor Bahru
-language   : C++
-interest   : Computer Technology
-focus      : [Programming, Network fundamentals, Cybersecurity, Problem solving]
-```
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00d2ff,100:302b63&height=3" alt="divider" />
 
-## ⚡ Tech stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,vscode,github,git,windows,linux&theme=dark" alt="C++, Python, VS Code, GitHub, Git, Windows, Linux"/>
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode,linux&theme=dark" alt="skills" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Network_Security-302b63?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Network Security" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
-## 🔐 Areas of interest
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:302b63,100:00d2ff&height=3" alt="divider" />
 
-| Area | Focus |
-|:--|:--|
-| 🌐 Networking | High |
-| 🔐 Cybersecurity | High |
-| 🛡️ Ethical Hacking | Learning |
-| 🔑 Cryptography | Exploring |
-| ☁️ Cloud Security | Exploring |
-| 🐧 Linux | Learning |
-
-## 🚀 Featured projects
-
-| Project | About | Tags |
-|:--|:--|:--|
-| **Student Management System** | A C++ practice application for managing student records | `C++` `Functions` |
-| **Personal Portfolio** | A developer profile showcasing skills and learning progress | `HTML` `Markdown` |
-| **Network Security Notes** | Study notes on networking and cybersecurity fundamentals | `Networking` `Security` |
-| **Calculator Application** | A simple calculator built with programming logic | `C++` `Logic` |
-
-## 📚 Learning journey
-
-| Path | Status |
-|:--|:--|
-| C++ Fundamentals | 🔵 Started |
-| GitHub Basics | 🔵 Started |
-| Python | ⚪ Planned |
-| Linux | ⚪ Planned |
-| TCP/IP | ⚪ Planned |
-| Network Security | ⚪ Planned |
-| Cryptography | ⚪ Planned |
-
-## 🎯 Career interests
-
-`Network Security Engineer` `Cybersecurity Analyst` `Network Administrator` `Security Consultant` `Penetration Tester`
-
-## 💡 Beyond code
-
-**Strengths:** Critical thinking, problem solving, teamwork, self learning, time management, creativity
-
-**Interests:** 🎮 Gaming, 💻 Laptop technology, 🏎️ Automotive, 🤖 Artificial intelligence
-
-## 📊 GitHub statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xuan554871-sys&show_icons=true&icon_color=38BDF8&theme=tokyonight&hide_border=true&bg_color=0D1B36&title_color=38BDF8" alt="GitHub stats"/> <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xuan554871-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B36&title_color=38BDF8" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=xuan554871-sys&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xuan554871-sys&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=xuan554871-sys&theme=tokyonight&hide_border=true&background=0D1B36&ring=38BDF8&fire=F97316" alt="GitHub streak"/>
+<br/>
 
-<img src="assets/footer.svg" width="100%" alt="Learning today, securing tomorrow"/>
+<img src="https://streak-stats.demolab.com?user=xuan554871-sys&theme=tokyonight&hide_border=true" alt="streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xuan554871-sys&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:302b63,100:0f0c29&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70" alt="footer" />
