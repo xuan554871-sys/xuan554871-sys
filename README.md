@@ -1,280 +1,288 @@
-<!-- ================================= -->
-
-<!--       WONG JING XUAN PROFILE      -->
-
-<!-- ================================= -->
+<!-- WONG JING XUAN - PREMIUM GITHUB PROFILE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=160&section=header&text=WONG%20JING%20XUAN&fontSize=42&fontColor=38BDF8&fontAlignY=40&desc=NETWORK%20SECURITY%20STUDENT%20%7C%20UTM&descSize=15&descColor=C8D8EA&descAlignY=70"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Exploring+the+World+of+Cybersecurity;Code.+Connect.+Secure." />
-
-📍 Johor Bahru, Malaysia   |   🎓 Universiti Teknologi Malaysia
-
-
-
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0B1630&text=WONG%20JING%20XUAN&fontSize=38&fontColor=FFFFFF&fontAlign=35&fontAlignY=40&desc=NETWORK%20SECURITY%20STUDENT%20%7C%20UTM&descAlign=35&descAlignY=65&descSize=15"/>
 
 </div>
 
-<table>
+<table width="100%" bgcolor="#0B1220">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" align="center" valign="middle">
 
-👨‍💻 ABOUT ME
+<img src="https://img.icons8.com/fluency/144/user-male-circle.png" width="115"/>
 
-Hello! I'm Wong Jing Xuan, a Network Security student at UTM.
+</td>
+<td width="75%" valign="middle">
 
-I enjoy exploring computer technology, programming and cybersecurity. My goal is to understand how digital systems work and develop practical technical skills.
+WONG JING XUAN
 
-<img src="https://img.shields.io/badge/EDUCATION-UTM-2563EB?style=flat-square"/> <img src="https://img.shields.io/badge/LOCATION-Johor%20Bahru-0891B2?style=flat-square"/>
+<font color="#38BDF8">Network Security Student</font>
 
 🎓 Universiti Teknologi Malaysia
 
-🔐 Network Security
+📍 Johor Bahru, Malaysia
 
-💻 C++ Programming
+💻 C++ Programmer
 
-🖥️ Computer Technology
+🔐 Cybersecurity Enthusiast
 
-🌐 Networking Enthusiast
+</td>
+</tr>
+</table>
 
-🎯 CURRENT OBJECTIVES
+<table width="100%" bgcolor="#101B30">
+<tr>
+<td colspan="2">
 
-Develop programming skills
+<div align="center">
 
-Understand network infrastructure
+<font color="#38BDF8">WELCOME TO MY DIGITAL SPACE</font>
 
-Explore cybersecurity
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Learn+%7C+Code+%7C+Explore;Building+My+Cybersecurity+Journey;Technology+Never+Stops+Evolving"/>
 
-Improve technical problem-solving
+</div>
 
-📌 PROFILE DETAILS
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Field
+<font color="#38BDF8">01 / ABOUT ME</font>
 
-Information
+Hello! I'm Wong Jing Xuan, currently pursuing my studies in Network Security at UTM.
 
-Name
+I enjoy exploring technology, programming, computer systems and cybersecurity.
 
-Wong Jing Xuan
+PERSONAL INFORMATION
 
-University
+🎓 University: UTM
 
-UTM
+🔐 Field: Network Security
 
-Course
+📍 Location: Johor Bahru
 
-Network Security
+💻 Language: C++
 
-Location
+🖥️ Interest: Computer Technology
 
-Johor Bahru
+CURRENT FOCUS
 
-Main Language
+Programming development
 
-C++
+Network fundamentals
 
-Interest
+Cybersecurity knowledge
 
-Cybersecurity
+Technical problem solving
 
 </td>
 <td width="50%" valign="top">
 
-⚡ TECHNICAL ARSENAL
+<font color="#38BDF8">02 / TECHNICAL SKILLS</font>
 
-Programming Languages
+PROGRAMMING
 
-<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" width="160"/>
 
-Development Environment
+DEVELOPMENT TOOLS
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,github,git&theme=dark" width="160"/>
 
-Operating Systems
+OPERATING SYSTEMS
 
-<img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" width="160"/>
 
-TECHNOLOGY STACK
-
-
+TECHNOLOGY
 
 
 
 
-💡 CORE COMPETENCIES
-
-Problem Solving
-
-Logical Thinking
-
-Programming Fundamentals
-
-Team Collaboration
-
-Independent Learning
 
 </td>
 </tr>
-
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-🔐 CYBERSECURITY INTERESTS
+<font color="#34D399">03 / AREAS OF INTEREST</font>
 
-Specialization
+Technology
 
 Focus
 
-🌐 Network Security
+🌐 Networking
 
 High
 
-🔒 Cryptography
+🔐 Cybersecurity
 
-Learning
+High
 
 🛡️ Ethical Hacking
 
-Exploring
+Learning
 
-🔍 Digital Forensics
+🔑 Cryptography
 
 Exploring
 
 ☁️ Cloud Security
 
-Interested
+Exploring
 
-🖥️ Linux Security
+🐧 Linux
 
 Learning
 
-🧠 RESEARCH INTERESTS
+</td> <td width="50%" valign="top">
 
-Network Infrastructure
+<font color="#A78BFA">04 / PERSONAL SKILLS</font>
 
-System Vulnerabilities
+🧠 Critical Thinking
 
-Information Security
+⚙️ Problem Solving
 
-Secure Communication
+🤝 Teamwork
 
-</td>
-<td valign="top">
+📚 Self Learning
 
-🚀 PROJECT SHOWCASE
+⏱️ Time Management
 
-01. Student Management System
+💡 Creativity
 
-A C++ application for organizing student records.
+PERSONAL INTERESTS
 
-C++ Logic Console
+🎮 Gaming
 
-02. Personal Portfolio
+💻 Laptop Technology
 
-A personal website and developer profile.
-
-HTML CSS GitHub
-
-03. Network Security Notes
-
-A collection of networking and cybersecurity learning notes.
-
-Networking Documentation
-
-04. Calculator Application
-
-A basic application using programming fundamentals.
-
-C++ Functions
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-📚 LEARNING ROADMAP
-
-C++ Fundamentals
-
-GitHub Basics
-
-Python Programming
-
-Computer Networking
-
-Linux Administration
-
-TCP/IP Protocols
-
-Network Security
-
-Cryptography
-
-Cybersecurity Labs
-
-</td>
-<td valign="top">
-
-🎮 BEYOND TECHNOLOGY
-
-💻 Laptop & Hardware
-
-🎮 PC Gaming
-
-🏎️ Automotive Technology
+🏎️ Automotive
 
 🤖 Artificial Intelligence
 
-🌍 Technology Exploration
-
-⚙️ Computer Systems
-
-🌟 PERSONAL MOTTO
-
-Stay curious. Keep learning. Build something meaningful.
-
 </td>
 </tr>
-</table>
-
-<div align="center">
-
-📊 GITHUB PERFORMANCE
-
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8"/>
-
-</div>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
-🏆 ACHIEVEMENTS
+<font color="#F472B6">05 / FEATURED PROJECTS</font>
 
-🎓 UTM Undergraduate
+01. Student Management System
 
-💻 C++ Programming
+A C++ practice application for managing student records.
 
-🌐 GitHub Portfolio
+C++ Functions
 
-🔐 Cybersecurity Learning
+02. Personal Portfolio
 
-🚀 Personal Development
+A developer profile showcasing skills and learning progress.
+
+HTML Markdown
+
+03. Network Security Notes
+
+Study notes about networking and cybersecurity fundamentals.
+
+Networking Security
+
+04. Calculator Application
+
+A simple calculator built using programming logic.
+
+C++ Logic
 
 </td>
 <td width="50%" valign="top">
 
-📡 CONNECT
+<font color="#38BDF8">06 / LEARNING JOURNEY</font>
+
+Learning Path
+
+Progress
+
+C++ Fundamentals
+
+Started
+
+GitHub Basics
+
+Started
+
+Python
+
+Planned
+
+Linux
+
+Planned
+
+TCP/IP
+
+Planned
+
+Network Security
+
+Planned
+
+Cryptography
+
+Planned
+
+<font color="#FBBF24">07 / CAREER INTERESTS</font>
+
+Network Security Engineer
+
+Cybersecurity Analyst
+
+Network Administrator
+
+Security Consultant
+
+Penetration Tester
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/> </a>
+<font color="#38BDF8">08 / GITHUB STATISTICS</font>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8&icon_color=38BDF8"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=101B30&ring=38BDF8&fire=F97316"/>
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<font color="#FBBF24">09 / ACHIEVEMENTS</font>
+
+🏅 UTM Student
+
+💻 C++ Learning
+
+🌐 GitHub Portfolio
+
+🔐 Cybersecurity Exploration
+
+</td> <td width="50%" valign="top">
+
+<font color="#38BDF8">10 / CONTACT</font>
+
+<div align="center">
+
+
+
+
+
+
 
 </div>
 
@@ -284,10 +292,12 @@ Stay curious. Keep learning. Build something meaningful.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B75,100:06B6D4&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B30,50:123B75,100:0891B2&height=100&section=footer"/>
 
 WONG JING XUAN
 
-BUILD   •   LEARN   •   INNOVATE   •   SECURE
+BUILD • LEARN • INNOVATE • SECURE
+
+Learning today, securing tomorrow.
 
 </div>
