@@ -1,271 +1,49 @@
-WONG JING XUAN | Network Security
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123B75,100:00B4D8&height=170&section=header&text=WONG%20JING%20XUAN&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=NETWORK%20SECURITY%20%7C%20UTM&descSize=16&descAlignY=58" width="100%">
+# `> YOUR_HANDLE`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=550&lines=Cybersecurity+Enthusiast;Network+Security+Student;Future+Security+Professional" />
+**Network & Security Student · Packet Analysis · Defensive Systems · Lab Engineering**
 
-📍 Johor Bahru, Malaysia · 🎓 Universiti Teknologi Malaysia
-
-
-
+[![Focus](https://img.shields.io/badge/focus-network%20%26%20security-0f172a?style=for-the-badge&labelColor=020617&color=38bdf8)](https://github.com)
+[![Mode](https://img.shields.io/badge/labs-packet%20%26%20hardening-0f172a?style=for-the-badge&labelColor=020617&color=22c55e)](https://github.com)
+[![Scope](https://img.shields.io/badge/scope-authorized%20labs%20only-0f172a?style=for-the-badge&labelColor=020617&color=f59e0b)](https://github.com)
 
 </div>
 
-<table>
-<tr>
-<td width="52%" valign="top">
-
-👨🏻‍💻 ABOUT ME
-
-Hi! I'm Wong Jing Xuan, a Network Security student at Universiti Teknologi Malaysia.
-
-I am passionate about technology, programming and understanding how computer systems work. Currently developing my technical knowledge and exploring the world of cybersecurity.
-
-🎓 UTM Student
-
-🔐 Network Security
-
-🌏 Johor Bahru, Malaysia
-
-💻 C++ Programmer (Beginner)
-
-🖥️ Computer & Laptop Enthusiast
-
-🚀 Lifelong Learner
-
-🎯 CURRENT GOALS
-
-Improve programming skills
-
-Master computer networking
-
-Learn Linux administration
-
-Understand cybersecurity fundamentals
-
-Develop practical technical projects
-
-📌 QUICK INFORMATION
-
-Category
-
-Information
-
-University
-
-UTM
-
-Major
-
-Network Security
-
-Language
-
-C++
-
-Level
-
-Undergraduate
-
-Location
-
-Malaysia
-
-Status
-
-Learning
-
-</td>
-<td width="48%" valign="top">
-
-⚡ TECHNICAL SKILLS
-
-Programming
-
-
-
-
-Development Tools
-
-
-
-
-
-Operating Systems
-
-
-
-
-🧩 TECHNOLOGY INTERESTS
-
-
-
-
-
-
-
-🌐 SOFT SKILLS
-
-Problem Solving
-
-Critical Thinking
-
-Team Collaboration
-
-Time Management
-
-Self Learning
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-🚀 FEATURED PROJECTS
-
-01 | Student Management System
-
-A simple C++ application for managing student information and records.
-
-C++ Programming
-
-02 | Network Security Notes
-
-Personal learning notes covering networking concepts and security fundamentals.
-
-Networking Cybersecurity
-
-03 | Calculator Application
-
-A basic calculator application using programming fundamentals.
-
-C++ Logic
-
-04 | Personal GitHub Portfolio
-
-A personal developer portfolio to showcase learning progress and projects.
-
-Markdown GitHub
-
-</td>
-<td valign="top">
-
-🔬 AREAS OF INTEREST
-
-🔹 Network Infrastructure
-
-🔹 Information Security
-
-🔹 Ethical Hacking
-
-🔹 Penetration Testing
-
-🔹 Cryptography
-
-🔹 Digital Forensics
-
-📚 LEARNING ROADMAP
-
-Learn C++ fundamentals
-
-Create GitHub profile
-
-Python programming
-
-Linux fundamentals
-
-TCP/IP networking
-
-Network security
-
-Cryptography
-
-Practical security labs
-
-🎮 PERSONAL INTERESTS
-
-Computer Hardware
-
-Laptop Technology
-
-Gaming
-
-Automotive Technology
-
-Artificial Intelligence
-
-Exploring New Technology
-
-</td>
-</tr>
-</table>
-
-📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&rank_icon=github">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8">
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117">
-
-</div>
-
-🏆 ACHIEVEMENTS & ACTIVITIES
-
-Achievement
-
-Description
-
-🎓 University Student
-
-UTM
-
-💻 Programming
-
-C++ Fundamentals
-
-🌐 GitHub
-
-Personal Portfolio
-
-🔐 Cybersecurity
-
-Independent Learning
-
-🚀 Development
-
-Personal Projects
-
-📡 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
-<div align="center">
-
-💭 DAILY DEVELOPER MOTIVATION
-
-"Great things are built one line of code at a time."
-
-BUILD • LEARN • SECURE • REPEAT
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B75,100:07152E&height=110&section=footer" width="100%">
-
-</div>
+---
+
+### `// OPERATING PRINCIPLES`
+
+```text
+[ Asset & Trust Boundary ] ──▶ [ Threat Model ] ──▶ [ Capture & Verify ] ──▶ [ Hardened Control ]
+Verify on the wire: Assumptions fail fast when checked against packet captures, routing tables, sockets, and TLS handshakes.
+Defense in depth: Relying on a single perimeter rule is fragile; pair segmentation, least privilege, logging, and patch discipline.
+Understand primitives first: Know TCP/IP, DNS, IAM, and cryptography basics before leaning on high-level scanners or wrappers.
+Controlled scope only: Run traffic captures, scans, and exploit labs strictly inside isolated local networks or authorized lab environments.
+// CORE DOMAINS
+Domain	Focus Areas
+Networking	TCP/IP · DNS · HTTP/HTTPS · Subnetting & VLANs · Routing · Firewalls
+Security & Auth	TLS/PKI · IAM & RBAC · OWASP Top 10 · Vulnerability Triage · Log Analysis
+Tooling & Scripting	Wireshark / tcpdump · Nmap · Linux CLI · Python · Bash · Git
+Lab & Virtualization	Virtual Machines · Isolated Lab Nets · Docker · Packet Captures (.pcap)
+// REPOSITORY ARCHITECTURE
+net-lab-notes — Structured notes on protocol behavior, subnetting, DNS resolution, and firewall rule logic.
+pcap-casefiles — Annotated packet captures, filter recipes, and handshake walk-throughs from isolated lab exercises.
+linux-hardening-scripts — Repeatable baseline checks, SSH/firewall config notes, and log-parsing helpers for lab VMs.
+vuln-writeups — Root-cause notes, reproduction steps in lab targets, and concrete remediation steps.
+// CURRENT LAB FOCUS
+Traffic & Protocol Inspection: Tracing TCP state transitions, DNS queries, and TLS handshakes to spot anomalies early.
+Host & Network Hardening: Tightening service exposure, least-privilege access, and audit logging on Linux lab hosts.
+Practical Automation: Writing clean Python and Bash scripts to parse logs, check configs, and speed up repetitive lab tasks.
+// CONNECT
+GitHub: @YOUR_USERNAME
+Email: you@yourdomain.com
+### Customization Checklist
+* Swap `YOUR_HANDLE`, `YOUR_USERNAME`, `you@yourdomain.com`, and the repo names so they match real repositories you actually maintain.
+* Keep each repo description honest—recruiters and peers check pinned repos right after reading the profile.
+
+<ElicitationsGroup message="Where should we take this next?">
+  <Elicitation label="Customize this for my exact security tools" query="Customize this network and security student GitHub README using Wireshark, Nmap, Linux, Python, and two lab repositories."/>
+  <Elicitation label="Add a pinned-repo showcase section" query="Add a clean pinned-repositories and lab-project section to this network and security student GitHub README."/>
+  <Elicitation label="Add a GitHub Actions README check" query="Create a GitHub Actions workflow that checks markdown links and formatting in this GitHub profile README."/>
+</ElicitationsGroup>
