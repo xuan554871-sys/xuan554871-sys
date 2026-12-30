@@ -1,269 +1,86 @@
-<!-- WONG JING XUAN | GITHUB PROFILE -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0B1630&text=WONG%20JING%20XUAN&fontSize=38&fontColor=FFFFFF&fontAlign=35&fontAlignY=40&desc=NETWORK%20SECURITY%20STUDENT%20%7C%20UTM&descAlign=35&descAlignY=65&descSize=15"/>
+<img src="assets/header.svg" width="100%" alt="Wong Jing Xuan, Network Security student at UTM"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Learn+%7C+Code+%7C+Explore;Building+My+Cybersecurity+Journey;Technology+Never+Stops+Evolving"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=480&lines=Learn+%7C+Code+%7C+Explore;Building+My+Cybersecurity+Journey;Technology+Never+Stops+Evolving" alt="Learn, code, explore"/>
 
-📍 Johor Bahru, Malaysia | 🎓 Universiti Teknologi Malaysia
+📍 Johor Bahru, Malaysia &nbsp;&nbsp; 🎓 Universiti Teknologi Malaysia
 
-
+<a href="https://github.com/xuan554871-sys"><img src="https://img.shields.io/badge/GitHub-0D2147?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-👨‍💻 ABOUT ME
-
-Hello! I'm Wong Jing Xuan, currently pursuing my studies in Network Security at UTM.
-
-I enjoy exploring technology, programming, computer systems and cybersecurity.
-
-PERSONAL INFORMATION
-
-🎓 University: UTM
-
-🔐 Field: Network Security
-
-📍 Location: Johor Bahru
-
-💻 Language: C++
-
-🖥️ Interest: Computer Technology
-
-CURRENT FOCUS
-
-Programming development
-
-Network fundamentals
-
-Cybersecurity knowledge
-
-Technical problem solving
-
-</td>
-<td width="50%" valign="top">
-
-⚡ TECHNICAL SKILLS
-
-PROGRAMMING
-
-<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark"/>
-
-DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=vscode,github,git&theme=dark"/>
-
-OPERATING SYSTEMS
-
-<img src="https://skillicons.dev/icons?i=windows,linux&theme=dark"/>
-
-TECHNOLOGY
-
-
-
-
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-🔐 AREAS OF INTEREST
-
-Technology
-
-Focus
-
-🌐 Networking
-
-High
-
-🔐 Cybersecurity
-
-High
-
-🛡️ Ethical Hacking
-
-Learning
-
-🔑 Cryptography
-
-Exploring
-
-☁️ Cloud Security
-
-Exploring
-
-🐧 Linux
-
-Learning
-
-</td>
-<td valign="top">
-
-💡 PERSONAL SKILLS
-
-🧠 Critical Thinking
-
-⚙️ Problem Solving
-
-🤝 Teamwork
-
-📚 Self Learning
-
-⏱️ Time Management
-
-💡 Creativity
-
-PERSONAL INTERESTS
-
-🎮 Gaming
-
-💻 Laptop Technology
-
-🏎️ Automotive
-
-🤖 Artificial Intelligence
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-🚀 FEATURED PROJECTS
-
-01. Student Management System
-
-A C++ practice application for managing student records.
-
-C++ Functions
-
-02. Personal Portfolio
-
-A developer profile showcasing skills and learning progress.
-
-HTML Markdown
-
-03. Network Security Notes
-
-Study notes about networking and cybersecurity fundamentals.
-
-Networking Security
-
-04. Calculator Application
-
-A simple calculator built using programming logic.
-
-C++ Logic
-
-</td> <td valign="top">
-
-📚 LEARNING JOURNEY
-
-Learning Path
-
-Progress
-
-C++ Fundamentals
-
-Started
-
-GitHub Basics
-
-Started
-
-Python
-
-Planned
-
-Linux
-
-Planned
-
-TCP/IP
-
-Planned
-
-Network Security
-
-Planned
-
-Cryptography
-
-Planned
-
-🎯 CAREER INTERESTS
-
-Network Security Engineer
-
-Cybersecurity Analyst
-
-Network Administrator
-
-Security Consultant
-
-Penetration Tester
-
-</td> </tr>
-
-<tr> <td colspan="2">
+## 👨‍💻 About me
+
+Hello! I'm Wong Jing Xuan, studying Network Security at UTM. I enjoy exploring technology, programming, computer systems and cybersecurity.
+
+```yaml
+university : UTM
+field      : Network Security
+location   : Johor Bahru
+language   : C++
+interest   : Computer Technology
+focus      : [Programming, Network fundamentals, Cybersecurity, Problem solving]
+```
+
+## ⚡ Tech stack
 
 <div align="center">
 
-📊 GITHUB STATISTICS
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xuan554871-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8&icon_color=38BDF8"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xuan554871-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8"/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=xuan554871-sys&theme=tokyonight&hide_border=true&background=101B30&ring=38BDF8&fire=F97316"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,vscode,github,git,windows,linux&theme=dark" alt="C++, Python, VS Code, GitHub, Git, Windows, Linux"/>
 
 </div>
 
-</td> </tr>
+## 🔐 Areas of interest
 
-<tr>
-<td valign="top">
+| Area | Focus |
+|:--|:--|
+| 🌐 Networking | High |
+| 🔐 Cybersecurity | High |
+| 🛡️ Ethical Hacking | Learning |
+| 🔑 Cryptography | Exploring |
+| ☁️ Cloud Security | Exploring |
+| 🐧 Linux | Learning |
 
-🏆 ACHIEVEMENTS
+## 🚀 Featured projects
 
-🎓 UTM Student
+| Project | About | Tags |
+|:--|:--|:--|
+| **Student Management System** | A C++ practice application for managing student records | `C++` `Functions` |
+| **Personal Portfolio** | A developer profile showcasing skills and learning progress | `HTML` `Markdown` |
+| **Network Security Notes** | Study notes on networking and cybersecurity fundamentals | `Networking` `Security` |
+| **Calculator Application** | A simple calculator built with programming logic | `C++` `Logic` |
 
-💻 C++ Learning
+## 📚 Learning journey
 
-🌐 GitHub Portfolio
+| Path | Status |
+|:--|:--|
+| C++ Fundamentals | 🔵 Started |
+| GitHub Basics | 🔵 Started |
+| Python | ⚪ Planned |
+| Linux | ⚪ Planned |
+| TCP/IP | ⚪ Planned |
+| Network Security | ⚪ Planned |
+| Cryptography | ⚪ Planned |
 
-🔐 Cybersecurity Exploration
+## 🎯 Career interests
 
-</td>
-<td valign="top">
+`Network Security Engineer` `Cybersecurity Analyst` `Network Administrator` `Security Consultant` `Penetration Tester`
 
-📡 CONNECT WITH ME
+## 💡 Beyond code
+
+**Strengths:** Critical thinking, problem solving, teamwork, self learning, time management, creativity
+
+**Interests:** 🎮 Gaming, 💻 Laptop technology, 🏎️ Automotive, 🤖 Artificial intelligence
+
+## 📊 GitHub statistics
 
 <div align="center">
 
-<a href="https://github.com/xuan554871-sys"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xuan554871-sys&show_icons=true&icon_color=38BDF8&theme=tokyonight&hide_border=true&bg_color=0D1B36&title_color=38BDF8" alt="GitHub stats"/> <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xuan554871-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B36&title_color=38BDF8" alt="Top languages"/>
 
-<a href="https://www.linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
+<img width="90%" src="https://streak-stats.demolab.com?user=xuan554871-sys&theme=tokyonight&hide_border=true&background=0D1B36&ring=38BDF8&fire=F97316" alt="GitHub streak"/>
 
-</div>
-
-</td> </tr> </table>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B30,50:123B75,100:0891B2&height=100&section=footer"/>
-
-WONG JING XUAN
-
-BUILD • LEARN • INNOVATE • SECURE
-
-Learning today, securing tomorrow.
+<img src="assets/footer.svg" width="100%" alt="Learning today, securing tomorrow"/>
 
 </div>
