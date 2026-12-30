@@ -249,9 +249,6 @@ Penetration Tester
 
 <font color="#38BDF8">08 / GITHUB STATISTICS</font>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8&icon_color=38BDF8"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=101B30&title_color=38BDF8"/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=101B30&ring=38BDF8&fire=F97316"/>
 
